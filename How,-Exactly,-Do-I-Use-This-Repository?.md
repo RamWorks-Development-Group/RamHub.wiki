@@ -18,5 +18,3 @@ Here's your first solution: the release tab. Be wary that you do have to downloa
 1. Select either the URL that says _^DOWNLOAD LINK^_ or the .pdf file under the _Assets_ section.
 
 **You're done!**
-
-_finish this page later lol -theshmunguss1_
