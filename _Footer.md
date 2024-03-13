@@ -1,0 +1,1 @@
+RamWorks Development Group is under the GNU GPLv3 license. You may do anything you want with these projects except distribute closed-source versions.
