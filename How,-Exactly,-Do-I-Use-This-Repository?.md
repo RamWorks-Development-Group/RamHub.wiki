@@ -12,9 +12,8 @@ Here's your first solution: the release tab. Be wary that you do have to downloa
 
 1. Ensure that you're on the Code tab.![step1img](https://raw.githubusercontent.com/theshmunguss1/RamHub/main/wiki-src/imgs/guide1/step1.png)
 1. Select the _Releases_ tab.
-1. Select the _Tags_ tab.
-1. Select whatever product you would like.
-1. Select whatever release you would like to download.
+1. Use _CTRL+F_ to search for your preferred release (RN for Ram Networks, WN for WebWorks)
+1. Select whatever release you would like to download (latest release reccommended).
 1. Select either the URL that says _^DOWNLOAD LINK^_ or the .pdf file under the _Assets_ section.
 
 **You're done!**
